@@ -1,0 +1,7 @@
+.container{
+    border: 2px solid black;
+    box-sizing: border-box;
+    background-color: #ddd;
+    width: 60vb;
+    flex-wrap: wrap;
+}
